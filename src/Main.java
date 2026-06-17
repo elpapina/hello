@@ -2,14 +2,20 @@
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
-        //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-        // to see how IntelliJ IDEA suggests fixing it.
-        System.out.printf("Hello and welcome!");
+            // создаём объект для нестатических методов
+            SecondStep obj = new SecondStep();
 
-        for (int i = 1; i <= 5; i++) {
-            //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-            // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-            System.out.println("i = " + i);
-        }
+            // задача 1: drawsMonitorsCounter
+            int leftoverMonitors = obj.drawsMonitorsCounter(10, 3);
+            System.out.println("Остаток мониторов: " + leftoverMonitors);
+
+            // задача 2: priceCalculation
+            double totalPrice = obj.priceCalculation(8.50, 2);
+            System.out.println("Итоговая стоимость: " + totalPrice);
+
+            // задача 3: calcCircleRadius (статический метод, без объекта)
+            System.out.print("Радиус окружности: ");
+            SecondStep.calcCircleRadius(123);
+
     }
 }
