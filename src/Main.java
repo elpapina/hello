@@ -25,5 +25,7 @@ public class Main {
         double varDouble = 66.8;
         boolean varBoolean = true;
         char varChar = 'B';
-    }
+
+        boolean result = FourthStep.isWeekend("Saturday");
+        System.out.println(result);}
 }
