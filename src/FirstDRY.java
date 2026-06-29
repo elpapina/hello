@@ -8,8 +8,7 @@ public class FirstDRY {
 
     public static int weekendCount(String[] days) {
         int counter = 0;
-        for (int i = 0; i < days.length; i++) {
-            String dayName = days[i];
+        for (String dayName : days) {
             if (isWeekend(dayName)) {
                 counter++;
             }
