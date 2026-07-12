@@ -31,7 +31,7 @@ public class Main {
 
 
 class BankClient {
-    String client;
+    private String client;
 
     public BankClient(String client) {
         this.client = client;
@@ -50,11 +50,9 @@ class BankDecisionMaker implements BankWorker {
     @Override
     public boolean checkClientForCredit(BankClient client) throws BadCreditHistoryException,
             ProblemWithLawException {
-        if (client.getClient().equals("Tax evader")) {
-            throw new ProblemWithLawException();
-        }
-        if (client.getClient().equals("Have bad credit history")) {
-            throw new BadCreditHistoryException();
+        switch (client.getClient()) {
+            case "Tax evader" -> throw new ProblemWithLawException();
+            case "Have bad credit history" -> throw new BadCreditHistoryException();
         }
         return true;
     }
