@@ -15,10 +15,9 @@ public class Main {
             i++;
         }
 
-        Iterator<String> it2 = numbers.descendingIterator();
-        while (it2.hasNext()) {
-            System.out.print(it2.next()+ " ");
-        }
+        Collections.reverse(numbers);
+        String result = String.join(" ", numbers);
+        System.out.println(result);
     }
 
 
