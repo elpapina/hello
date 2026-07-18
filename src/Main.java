@@ -1,14 +1,27 @@
+import java.util.*;
+
 public class Main {
     public static void main(String[] args) {
-        Box<String> b = Box.getBox();
-    }
-    public static class Box<T> {
-        private T object;
+        Scanner scanner = new Scanner(System.in);
+        LinkedList<String> numbers = new LinkedList<>(List.of(scanner.nextLine().split("\\s+")));
 
-        public static <T> Box<T> getBox() {
-            return new Box<T>();
+        Iterator<String> it = numbers.iterator();
+        int i = 0;
+        while (it.hasNext()) {
+            String element = it.next();
+            if (i % 2 == 0) {
+                it.remove();
+            }
+            i++;
+        }
+
+        Iterator<String> it2 = numbers.descendingIterator();
+        while (it2.hasNext()) {
+            System.out.print(it2.next()+ " ");
         }
     }
+
+
 }
 
 
