@@ -8,10 +8,10 @@ public class Main {
 
         mapper.configure(DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES, false);
 
-        final String JSON = "{\"id\": 2, \"name\": \"faye\", \"email\": {\"email\": \"faye@reqres.in\"}}";
+        String json = "{\"id\": 2, \"name\": \"faye\", \"email\": {\"email\": \"faye@reqres.in\"}}";
 
         try {
-            User user = mapper.readValue(JSON, User.class);
+            User user = mapper.readValue(json, User.class);
             System.out.println(user.getId());
             System.out.println(user.getName());
             System.out.println(user.getEmail());
