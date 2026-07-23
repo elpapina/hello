@@ -4,18 +4,18 @@ import com.fasterxml.jackson.databind.ObjectMapper;
 public class Main {
     static final ObjectMapper MAPPER = new ObjectMapper();
 
-    public static void main(String[] args) {
-        String json = "{\"id\": 2, \"name\": \"faye\", \"email\": {\"email\": \"faye@reqres.in\"}}";
+    public static void main(String[] args)  {
+        String json2 = buildRequestBody("Elvira", "QA Engineer");
+        System.out.println(json2);
+    }
+    public static String buildRequestBody (String name, String job) {
+        CreateUserRequest request = new CreateUserRequest(name, job);
 
         try {
-            User user = MAPPER.readValue(json, User.class);
-            System.out.println(user.getId());
-            System.out.println(user.getName());
-            System.out.println(user.getEmail());
+            return MAPPER.writeValueAsString(request);
         } catch (JsonProcessingException e) {
-            System.out.println("Ошибка парсинга: " + e.getOriginalMessage());
+            throw new RuntimeException("Ошибка при сериализации", e);
         }
-
     }
 }
 
