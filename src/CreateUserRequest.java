@@ -1,6 +1,6 @@
 public class CreateUserRequest {
-    String name;
-    String job;
+    private String name;
+    private String job;
 
     public CreateUserRequest() {
     }
