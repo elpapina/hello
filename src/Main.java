@@ -8,4 +8,5 @@ public class Main {
     public UnaryOperator<Integer> sqrt() {
         return x -> x * x;
     }
+
 }
