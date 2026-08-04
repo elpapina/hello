@@ -5,10 +5,10 @@ import java.util.List;
 public class Main {
     public static void main(String[] args) {
         List<User> users = List.of(
-                new User(1L, "Alice", "alice@mail.com", "ADMIN", 30),
-                new User(2L, "Bob", "bob@mail.com", "USER", 22),
-                new User(3L, "Carol", "carol@mail.com", "USER", 28),
-                new User(4L, "Dan", "dan@mail.com", "MODERATOR", 35)
+                new User(1L, "Алла", "alla@mail.com", "ADMIN", 30),
+                new User(2L, "Кристина", "krist@mail.com", "USER", 22),
+                new User(3L, "Иван", "ivan@mail.com", "USER", 28),
+                new User(4L, "Екатерина", "kate@mail.com", "MODERATOR", 35)
         );
 
         UserService service = new UserService();
